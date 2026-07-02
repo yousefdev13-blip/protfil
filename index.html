@@ -1,0 +1,334 @@
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joo — Front-End Developer</title>
+  <link rel="stylesheet" href="./index.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./Copilot_20260429_014707.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="./Copilot_20260429_014707.png">
+  <link rel="icon" type="image/png" sizes="180x180" href="./Copilot_20260429_014707.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./Copilot_20260429_014707.png">
+</head>
+<body>
+
+  
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-text">
+        <span>J</span><span>o</span><span>o</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-sub">Initializing experience...</p>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">Joo<span class="dot">.</span></div>
+  <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="nav-status"><span class="status-dot"></span>Available for work</div>
+    <div class="nav-mobile-menu" id="nav-mobile">
+      <div class="nav-mobile-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag"><span>◆</span>Front-End Developer </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="glitch" data-text="Joo">Yousef Said</span> 
+      </h1>
+      <p class="hero-sub"><br><span class="neon"></span></p>
+      <div class="hero-hook">
+        "Anyone can build a website…<br>but not everyone can make it <em>unique.</em>"
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">My Projects <span>→</span></a>
+        <a href="joo-resume.pdf" class="btn btn-ghost" download>Download CV <i class="fas fa-download"></i></a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label"><span>01</span> About Me</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <div class="avatar-ring"></div>
+            <img src="./WhatsApp Image 2026-07-01 at 8.42.26 PM.jpeg" alt="Joo" class="avatar-core" />
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">16</span>
+              <span class="badge-txt">Years<br>Old</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <h2 class="section-title">Web<br><span class="outline">Developer</span></h2>
+          <p class="about-text">
+           I am a Front-End Developer focused on building modern and user-friendly web interfaces.
+I care about clean design and user experience, and I continuously improve my skills in HTML, CSS, JavaScript, and React.
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Skills Mastered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Ideas Left</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label"><span>02</span> Skills</div>
+      <h2 class="section-title"> Technologies <span class="outline">  I Use</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="HTML">
+          <div class="skill-icon"><i class="devicon-html5-plain colored"></i></div>
+          <div class="skill-name">HTML</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+          <div class="skill-hover-glow"></div>
+        </div>
+        <div class="skill-card" data-skill="CSS">
+          <div class="skill-icon"><i class="devicon-css3-plain colored"></i></div>
+          <div class="skill-name">CSS</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          <div class="skill-hover-glow"></div>
+        </div>
+        <div class="skill-card" data-skill="JS">
+          <div class="skill-icon"><i class="devicon-javascript-plain colored"></i></div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <div class="skill-hover-glow"></div>
+        </div>
+        <div class="skill-card" data-skill="React">
+          <div class="skill-icon"><i class="devicon-react-original colored"></i></div>
+          <div class="skill-name">React</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          <div class="skill-hover-glow"></div>
+        </div>
+        <div class="skill-card" data-skill="Git">
+          <div class="skill-icon"><i class="devicon-git-plain colored"></i></div>
+          <div class="skill-name">Git & GitHub</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          <div class="skill-hover-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label"><span>03</span> Projects</div>
+      <h2 class="section-title">Things I've <span class="outline">Built</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <img class="project-image" src="./WhatsApp Image 2026-07-01 at 7.51.26 PM.jpeg" alt="Modern Landing Page" />
+          <div class="project-num">01</div>
+          <div class="project-tag">banggood Page</div>
+          <h3 class="project-title">Banggood</h3>
+          <p class="project-desc"> </p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+<a href="https://ar.banggood.com/?p=QG132133330053201905&custlinkid=3773084" class="proj-link" target="_blank">Live Demo ↗</a>
+          
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-image" src="./WhatsApp Image 2026-07-01 at 7.52.10 PM.jpeg" alt="Link in Bio Website" />
+          <div class="project-num">02</div>
+          <div class="project-tag">yucca Page</div>
+          <h3 class="project-title">Yucca Packaging</h3>
+          <p class="project-desc"></p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+<a href="https://yucca.co.za/" class="proj-link" target="_blank">Live Demo ↗</a>
+            
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-image" src="./WhatsApp Image 2026-07-01 at 8.08.56 PM.jpeg" alt="Admin Dashboard UI" />
+          <div class="project-num">03</div>
+          <div class="project-tag">anubi.io page</div>
+          <h3 class="project-title">ANUBI</h3>
+          <p class="project-desc"></p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links"><a href="https://anubi.io/" class="proj-link">Live Demo ↗</a>
+            
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card hidden-project">
+          <img class="project-image" src="./project-4.jpg" alt="Personal Portfolio V2" />
+          <div class="project-num">04</div>
+          <div class="project-tag">Portfolio</div>
+          <h3 class="project-title">Personal Portfolio V2</h3>
+          <p class="project-desc">A stunning portfolio site with dark theme, custom cursor, smooth scroll animations, and interactive project cards.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live Demo ↗</a>
+            <a href="#" class="proj-link ghost">GitHub →</a>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card hidden-project">
+          <img class="project-image" src="./project-5.jpg" alt="Product Store UI" />
+          <div class="project-num">05</div>
+          <div class="project-tag">E-Commerce</div>
+          <h3 class="project-title">Product Store UI</h3>
+          <p class="project-desc">A modern product showcase with cart functionality, filtering, responsive grid layout, and smooth checkout flow.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live Demo ↗</a>
+            <a href="#" class="proj-link ghost">GitHub →</a>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card hidden-project">
+          <img class="project-image" src="./project-6.jpg" alt="Live Weather Dashboard" />
+          <div class="project-num">06</div>
+          <div class="project-tag">Weather App</div>
+          <h3 class="project-title">Live Weather Dashboard</h3>
+          <p class="project-desc">A real-time weather app with API integration, dynamic icons, city search, and 5-day forecast visualization.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live Demo ↗</a>
+            <a href="#" class="proj-link ghost">GitHub →</a>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+<div class="projects-more">
+  <span id="show-all-projects">View All <span>↓</span></span>
+</div>
+</xai:function_call name="edit_file">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label"><span>04</span> Contact</div>
+      <h2 class="section-title">Let's <span class="outline">Connect</span></h2>
+      <p class="contact-sub">Got a project in mind? Let's talk.</p>
+      <div class="contact-cards">
+        <a href="mailto:yousef.dev13@gmail.com" class="contact-card">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-val">yousef.dev13@gmail.com</span>
+          </div>
+          <div class="contact-arrow">↗</div>
+        </a>
+        <a href="https://wa.me/201117526092" class="contact-card" target="_blank">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-val">Message me</span>
+          </div>
+          <div class="contact-arrow">↗</div>
+        </a>
+        <a href="https://www.linkedin.com/in/yousef-said-b94b53376/" class="contact-card" target="_blank">
+          <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-val">Connect</span>
+          </div>
+          <div class="contact-arrow">↗</div>
+        </a>
+        <a href="https://github.com/yousefdev13-blip" class="contact-card" target="_blank">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-val">View Code</span>
+          </div>
+          <div class="contact-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Joo<span class="dot">.</span></span>
+      <span class="footer-copy">© 2025 — Designed & Built by Joo</span>
+      <span class="footer-tag">Front-End Developer</span>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>
